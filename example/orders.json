@@ -1,0 +1,6 @@
+[
+  {"order": "A01", "status": "sent", "units": 3},
+  {"order": "A02", "status": "open", "units": 0},
+  {"order": "A02", "status": "open", "units": null},
+  {"order": "A04", "status": "returned", "units": 1}
+]
