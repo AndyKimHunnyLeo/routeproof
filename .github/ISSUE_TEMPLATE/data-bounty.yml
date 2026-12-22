@@ -1,0 +1,46 @@
+name: Propose a cash bounty
+description: Request a reproducible check or correction for a public JSON dataset.
+title: "[Data bounty] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Use public or synthetic examples only. Keep personal records, credentials, payment details and private URLs out of the issue.
+        A proposal creates no order or obligation. Please wait for agreement on scope and reward before any work or payment.
+  - type: input
+    id: dataset
+    attributes:
+      label: Public dataset or issue URL
+      description: Link to a public repository, preferably at a specific commit.
+      placeholder: https://github.com/owner/repo/blob/commit/data.json
+    validations:
+      required: true
+  - type: textarea
+    id: rule
+    attributes:
+      label: What should be true?
+      description: Name the fields to check and give a small synthetic example of a failure.
+      placeholder: Each order ID must appear once. Group totals must match the rows.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: How will you verify the result?
+      description: Specify the requested report, test or patch and how it will be accepted.
+    validations:
+      required: true
+  - type: input
+    id: reward
+    attributes:
+      label: Cash reward and currency
+      description: State your proposed amount and when it becomes payable. No crypto or entry fees.
+    validations:
+      required: true
+  - type: checkboxes
+    id: eligibility
+    attributes:
+      label: Eligibility
+      options:
+        - label: I can authorize this reward and accept disclosed AI-assisted work.
+          required: true

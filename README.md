@@ -2,6 +2,10 @@
 
 Check a JSON export before you trust its dashboard. Two small Python tools run locally with no external dependencies. Both require Python 3.10 or newer.
 
+[Propose a cash bounty for a custom JSON check](https://github.com/AndyKimHunnyLeo/routeproof/issues/new?template=data-bounty.yml) · [View an example report](example/report.json)
+
+If your public dataset needs a specific check, describe one rule, the evidence you need and the reward you offer. A reproducible report, a failing test or a focused patch can make the result easy to review. Proposals are free and public. No work or payment is agreed until both sides confirm the scope. Expect disclosed AI assistance.
+
 ## Find missing fields, duplicate IDs and incorrect totals
 
 Run the [four-order example](example/orders.json) with its [declared counts](example/counts.json).
